@@ -1,0 +1,125 @@
+{
+  "loans": [
+    {
+      "loan_id": "v-fixed",
+      "application_date": "2026-03-02",
+      "threshold_year": 2026,
+      "principal_dwelling": true,
+      "credit_type": "closed_end",
+      "lien": "first",
+      "dwelling_personal_property": false,
+      "exemption": null,
+      "note_amount": "200000.00",
+      "total_loan_amount": "196000.00",
+      "points_and_fees": "7000.00",
+      "rate_terms": {
+        "type": "fixed",
+        "rate": "6.500"
+      },
+      "coverage_rate": "6.500",
+      "coverage_apr": "7.000",
+      "apor": "6.800",
+      "prepayment_terms": []
+    },
+    {
+      "loan_id": "v-arm",
+      "application_date": "2026-03-02",
+      "threshold_year": 2026,
+      "principal_dwelling": true,
+      "credit_type": "closed_end",
+      "lien": "first",
+      "dwelling_personal_property": false,
+      "exemption": null,
+      "note_amount": "200000.00",
+      "total_loan_amount": "196000.00",
+      "points_and_fees": "7000.00",
+      "rate_terms": {
+        "type": "index",
+        "initial_rate": "5.000",
+        "index_at_rate_set": "4.000",
+        "max_margin": "2.500"
+      },
+      "coverage_rate": "6.500",
+      "coverage_apr": "7.000",
+      "apor": "6.800",
+      "prepayment_terms": [
+        {
+          "chargeable_until_month": 36,
+          "percent_of_prepaid": "2.000",
+          "flat_amount": null,
+          "min_amount_prepaid": null
+        }
+      ]
+    },
+    {
+      "loan_id": "v-heloc",
+      "application_date": "2026-03-02",
+      "threshold_year": 2026,
+      "principal_dwelling": true,
+      "credit_type": "open_end",
+      "lien": "first",
+      "dwelling_personal_property": false,
+      "exemption": null,
+      "note_amount": "150000.00",
+      "total_loan_amount": "150000.00",
+      "points_and_fees": "1000.00",
+      "rate_terms": {
+        "type": "fixed",
+        "rate": "6.500"
+      },
+      "coverage_rate": "6.500",
+      "coverage_apr": "7.000",
+      "apor": "6.800",
+      "prepayment_terms": [
+        {
+          "chargeable_until_month": 36,
+          "percent_of_prepaid": null,
+          "flat_amount": "200.00",
+          "min_amount_prepaid": null
+        }
+      ]
+    },
+    {
+      "loan_id": "v-reverse",
+      "application_date": "2026-03-02",
+      "threshold_year": 2026,
+      "principal_dwelling": true,
+      "credit_type": "closed_end",
+      "lien": "first",
+      "dwelling_personal_property": false,
+      "exemption": "reverse_mortgage",
+      "note_amount": "200000.00",
+      "total_loan_amount": "196000.00",
+      "points_and_fees": "7000.00",
+      "rate_terms": {
+        "type": "fixed",
+        "rate": "6.500"
+      },
+      "coverage_rate": "6.500",
+      "coverage_apr": "7.000",
+      "apor": "6.800",
+      "prepayment_terms": []
+    },
+    {
+      "loan_id": "v-hfa",
+      "application_date": "2026-03-02",
+      "threshold_year": 2026,
+      "principal_dwelling": true,
+      "credit_type": "closed_end",
+      "lien": "first",
+      "dwelling_personal_property": false,
+      "exemption": "hfa_creditor",
+      "note_amount": "200000.00",
+      "total_loan_amount": "196000.00",
+      "points_and_fees": "7000.00",
+      "rate_terms": {
+        "type": "fixed",
+        "rate": "6.500"
+      },
+      "coverage_rate": "6.500",
+      "coverage_apr": "7.000",
+      "apor": "6.800",
+      "prepayment_terms": []
+    }
+  ]
+}
