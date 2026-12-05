@@ -1,0 +1,102 @@
+{
+  "loans": [
+    {
+      "loan_id": "hc-apr",
+      "application_date": "2026-03-02",
+      "threshold_year": 2026,
+      "principal_dwelling": true,
+      "credit_type": "closed_end",
+      "lien": "first",
+      "dwelling_personal_property": false,
+      "exemption": null,
+      "note_amount": "200000.00",
+      "total_loan_amount": "196000.00",
+      "points_and_fees": "7000.00",
+      "rate_terms": {
+        "type": "fixed",
+        "rate": "6.500"
+      },
+      "coverage_rate": "6.500",
+      "coverage_apr": "13.841",
+      "apor": "7.340",
+      "prepayment_terms": []
+    },
+    {
+      "loan_id": "hc-fees",
+      "application_date": "2026-03-02",
+      "threshold_year": 2026,
+      "principal_dwelling": true,
+      "credit_type": "closed_end",
+      "lien": "first",
+      "dwelling_personal_property": false,
+      "exemption": null,
+      "note_amount": "28000.00",
+      "total_loan_amount": "27000.00",
+      "points_and_fees": "1350.01",
+      "rate_terms": {
+        "type": "fixed",
+        "rate": "6.500"
+      },
+      "coverage_rate": "6.500",
+      "coverage_apr": "7.000",
+      "apor": "6.800",
+      "prepayment_terms": []
+    },
+    {
+      "loan_id": "hc-prepay",
+      "application_date": "2026-03-02",
+      "threshold_year": 2026,
+      "principal_dwelling": true,
+      "credit_type": "closed_end",
+      "lien": "first",
+      "dwelling_personal_property": false,
+      "exemption": null,
+      "note_amount": "200000.00",
+      "total_loan_amount": "196000.00",
+      "points_and_fees": "7000.00",
+      "rate_terms": {
+        "type": "fixed",
+        "rate": "6.500"
+      },
+      "coverage_rate": "6.500",
+      "coverage_apr": "7.000",
+      "apor": "6.800",
+      "prepayment_terms": [
+        {
+          "chargeable_until_month": 37,
+          "percent_of_prepaid": "1.000",
+          "flat_amount": null,
+          "min_amount_prepaid": null
+        }
+      ]
+    },
+    {
+      "loan_id": "hc-two",
+      "application_date": "2026-03-02",
+      "threshold_year": 2026,
+      "principal_dwelling": true,
+      "credit_type": "closed_end",
+      "lien": "subordinate",
+      "dwelling_personal_property": false,
+      "exemption": null,
+      "note_amount": "200000.00",
+      "total_loan_amount": "196000.00",
+      "points_and_fees": "7000.00",
+      "rate_terms": {
+        "type": "fixed",
+        "rate": "6.500"
+      },
+      "coverage_rate": "6.500",
+      "coverage_apr": "15.841",
+      "apor": "7.340",
+      "prepayment_terms": [
+        {
+          "chargeable_until_month": 36,
+          "percent_of_prepaid": "2.010",
+          "flat_amount": null,
+          "min_amount_prepaid": null
+        }
+      ]
+    }
+  ]
+}
